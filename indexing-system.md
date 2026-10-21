@@ -9,7 +9,7 @@ I view them more as a blank canvas: I use them to create project outlines, apps,
 I work like this:
 
 - I create repositories 
-- I aggregate the public repos in a Github Master Index. That's here: https://github.com/danielrosehill/Github-Master-Index. It should be automated (WIP).
+- I aggregate the public repos in a Github Master Index. That's here: https://github.com/danielrosehill/Start-Here. It should be automated (WIP).
 
 Over time, patterns emerge: I create a number of repositories about similar themes.
 
